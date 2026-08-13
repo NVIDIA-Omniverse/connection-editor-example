@@ -41,7 +41,7 @@ class UsdConnectExtension(omni.ext.IExt):
                 self._window.set_visibility_changed_fn(self._on_visibility_changed)
             else:
                 self._window.visible = True
-        else:
+        elif self._window is not None:
             self._window.visible = False
 
     def _toggle_window(self) -> None:
